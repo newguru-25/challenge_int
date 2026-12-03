@@ -12,7 +12,7 @@ git clone https://github.com/newguru-25/challenge.git
 # Clears the target directory and builds the project
 mvn clean install
 
-https://github.com/login?add_account=1&client_id=Ov23liV9UpD7Rnfnskm3&return_to=%2Flogin%2Foauth%2Fselect_account%3Fclient_id%3DOv23liV9UpD7Rnfnskm3%26code_challenge%3DNDW5vGv7D4BmmvSr_L6pwbIP6VLwI1HKNd3EI7JuwLY%26code_challenge_method%3DS256%26redirect_uri%3Dhttp%253A%252F%252F127.0.0.1%253A33428%252Fcallback%26response_type%3Dcode%26scope%3Drepo%2Bworkflow%26skip_account_picker%3Dtrue%26state%3Dhttp%253A%252F%252F127.0.0.1%253A33428%252Fcallback%253Fnonce%253D6270a59cd861ebf4744a71b2d8eeea5b
+https://github.com/login/oauth/select_account?client_id=Ov23liV9UpD7Rnfnskm3&code_challenge=Xuqw7xLWfLN3T8l1XZlhNMMn2saShYmrSOtzc11bInQ&code_challenge_method=S256&prompt=select_account&redirect_uri=http%3A%2F%2F127.0.0.1%3A33428%2Fcallback&response_type=code&scope=repo+workflow&state=http%3A%2F%2F127.0.0.1%3A33428%2Fcallback%3Fnonce%3D9b0bca0780d00d544594aafde39e35ad
 ```
 
 
